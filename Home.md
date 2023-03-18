@@ -25,7 +25,7 @@ template_path = proj/test/templates/gtk.css
 output_path = .config/gtk-4.0/gtk.css
 ```
 
-## Usage
+# Usage
 Assuming you are in the root of this project
 ```shell
 # Dark theme
@@ -38,7 +38,7 @@ Example:
 poetry run python matugen/main.py ~/wall/snow.png -l
 ```
 
-### Creating templates
+## Creating templates
 The basic syntax for using colors is `${color}`.
 
 There are multiple formats you can use:
