@@ -43,14 +43,14 @@ The basic syntax for using colors is `${color}`.
 
 There are multiple formats you can use:
 ```css
-@define-color primary @{primary}; # Result: ffb783
-@define-color primary @{primary.hex}; # Result: #ffb783
-@define-color primary @{primary.rgb}; # Result: rgb(255, 183, 131)
+@define-color primary @{primary}; /* Result: ffb783 */
+@define-color primary @{primary.hex}; /* Result: #ffb783 */
+@define-color primary @{primary.rgb}; /* Result: rgb(255, 183, 131) */
 ```
 
 You can also get the wallpaper by using:
 ```css
-@import url("@{wallpaper}"); Result: /home/user/wall/wallpaper.png
+@import url("@{wallpaper}"); /* Result: /home/user/wall/wallpaper.png */
 ```
 
 Example of all the colors you can use:
