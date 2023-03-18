@@ -50,7 +50,7 @@ There are multiple formats you can use:
 
 You can also get the wallpaper by using:
 ```css
-@import url("@{wallpaper}"); /* Result: /home/user/wall/wallpaper.png */
+@import url("@{wallpaper}"); /* Result: /path/to/wallpaper/ */
 ```
 
 Example of all the colors you can use:
