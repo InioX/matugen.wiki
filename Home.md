@@ -1,5 +1,3 @@
-Welcome to the matugen wiki!
-
 ## Usage
 
 ### Modes
@@ -235,7 +233,7 @@ matugen --json <JSON> <other-arguments>
 ```
 
 ### Help
-<img src="./assets/images/help.gif" width=450>
+<img src="https://github.com/InioX/matugen/blob/main/assets/images/help.gif" width=450>
 
 ```sh
 matugen -h
@@ -250,14 +248,14 @@ matugen --show-colors <other-arguments>
 ```
 
 ### Verbose mode
-<img src="./assets/images/verbose.gif" width=450>
+<img src="https://github.com/InioX/matugen/blob/main/assets/images/verbose.gif" width=450>
 
 ```sh
 matugen -v <other-arguments>
 ```
      
 ### Generate from an image
-<img src="./assets/images/image.gif" width=450>
+<img src="https://github.com/InioX/matugen/blob/main/assets/images/image.gif" width=450>
 
 ```sh
 # Dark mode
@@ -274,7 +272,7 @@ matugen image ~/wall/snow.png -l
 ```
      
 ### Generate from a color
-<img src="./assets/images/color.gif" width=450>
+<img src="https://github.com/InioX/matugen/blob/main/assets/images/color.gif" width=450>
 
 ```sh
 # Dark mode
