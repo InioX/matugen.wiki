@@ -36,7 +36,11 @@ machine-readable format. Can dump hex, rgba, hsl, etc.
 
 <details><summary>Result</summary>
 <p>
-     
+
+```sh
+matugen image <image> --json hex
+```
+
 ```json
 {
   "colors": {
@@ -44,180 +48,183 @@ machine-readable format. Can dump hex, rgba, hsl, etc.
       "background": "#000000",
       "error": "#ffb4ab",
       "error_container": "#93000a",
-      "inverse_on_surface": "#323032",
-      "inverse_primary": "#72518b",
-      "inverse_surface": "#e7e1e4",
-      "on_background": "#e7e1e4",
+      "inverse_on_surface": "#303033",
+      "inverse_primary": "#005ac1",
+      "inverse_surface": "#e3e2e6",
+      "on_background": "#e3e2e6",
       "on_error": "#690005",
       "on_error_container": "#ffb4ab",
-      "on_primary": "#412259",
-      "on_primary_container": "#f2daff",
-      "on_secondary": "#362d3b",
-      "on_secondary_container": "#ecdef1",
-      "on_surface": "#e7e1e4",
-      "on_surface_variant": "#ccc4cc",
-      "on_tertiary": "#47282a",
-      "on_tertiary_container": "#ffdadb",
-      "outline": "#958f96",
-      "outline_variant": "#4a454c",
-      "primary": "#dfb8fa",
-      "primary_container": "#593972",
+      "on_primary": "#002e69",
+      "on_primary_container": "#d8e2ff",
+      "on_secondary": "#253048",
+      "on_secondary_container": "#d8e2ff",
+      "on_surface": "#e3e2e6",
+      "on_surface_variant": "#c4c6d0",
+      "on_tertiary": "#44244a",
+      "on_tertiary_container": "#fed6ff",
+      "outline": "#8e9099",
+      "outline_variant": "#44474f",
+      "primary": "#adc6ff",
+      "primary_container": "#004494",
       "scrim": "#000000",
-      "secondary": "#cfc2d4",
-      "secondary_container": "#4d4352",
+      "secondary": "#bbc6e4",
+      "secondary_container": "#3b475f",
       "shadow": "#000000",
-      "source_color": "#bb96d6",
+      "source_color": "#4285f4",
       "surface": "#000000",
-      "surface_variant": "#131015",
-      "tertiary": "#ebbbbd",
-      "tertiary_container": "#603d40"
+      "surface_variant": "#0e1118",
+      "tertiary": "#e5b8e8",
+      "tertiary_container": "#5d3a62"
     },
     "dark": {
-      "background": "#1d1b1d",
+      "background": "#1b1b1f",
       "error": "#ffb4ab",
       "error_container": "#93000a",
-      "inverse_on_surface": "#323032",
-      "inverse_primary": "#72518b",
-      "inverse_surface": "#e7e1e4",
-      "on_background": "#e7e1e4",
+      "inverse_on_surface": "#303033",
+      "inverse_primary": "#005ac1",
+      "inverse_surface": "#e3e2e6",
+      "on_background": "#e3e2e6",
       "on_error": "#690005",
       "on_error_container": "#ffb4ab",
-      "on_primary": "#412259",
-      "on_primary_container": "#f2daff",
-      "on_secondary": "#362d3b",
-      "on_secondary_container": "#ecdef1",
-      "on_surface": "#e7e1e4",
-      "on_surface_variant": "#ccc4cc",
-      "on_tertiary": "#47282a",
-      "on_tertiary_container": "#ffdadb",
-      "outline": "#958f96",
-      "outline_variant": "#4a454c",
-      "primary": "#dfb8fa",
-      "primary_container": "#593972",
+      "on_primary": "#002e69",
+      "on_primary_container": "#d8e2ff",
+      "on_secondary": "#253048",
+      "on_secondary_container": "#d8e2ff",
+      "on_surface": "#e3e2e6",
+      "on_surface_variant": "#c4c6d0",
+      "on_tertiary": "#44244a",
+      "on_tertiary_container": "#fed6ff",
+      "outline": "#8e9099",
+      "outline_variant": "#44474f",
+      "primary": "#adc6ff",
+      "primary_container": "#004494",
       "scrim": "#000000",
-      "secondary": "#cfc2d4",
-      "secondary_container": "#4d4352",
+      "secondary": "#bbc6e4",
+      "secondary_container": "#3b475f",
       "shadow": "#000000",
-      "source_color": "#bb96d6",
-      "surface": "#1d1b1d",
-      "surface_variant": "#4a454c",
-      "tertiary": "#ebbbbd",
-      "tertiary_container": "#603d40"
+      "source_color": "#4285f4",
+      "surface": "#1b1b1f",
+      "surface_variant": "#44474f",
+      "tertiary": "#e5b8e8",
+      "tertiary_container": "#5d3a62"
     },
     "light": {
-      "background": "#fffbff",
+      "background": "#fefbff",
       "error": "#ba1a1a",
       "error_container": "#ffdad6",
-      "inverse_on_surface": "#f5eff2",
-      "inverse_primary": "#dfb8fa",
-      "inverse_surface": "#323032",
-      "on_background": "#1d1b1d",
+      "inverse_on_surface": "#f2f0f4",
+      "inverse_primary": "#adc6ff",
+      "inverse_surface": "#303033",
+      "on_background": "#1b1b1f",
       "on_error": "#ffffff",
       "on_error_container": "#410002",
       "on_primary": "#ffffff",
-      "on_primary_container": "#2a0a43",
+      "on_primary_container": "#001a41",
       "on_secondary": "#ffffff",
-      "on_secondary_container": "#201926",
-      "on_surface": "#1d1b1d",
-      "on_surface_variant": "#4a454c",
+      "on_secondary_container": "#0f1b32",
+      "on_surface": "#1b1b1f",
+      "on_surface_variant": "#44474f",
       "on_tertiary": "#ffffff",
-      "on_tertiary_container": "#2e1316",
-      "outline": "#7b757c",
-      "outline_variant": "#ccc4cc",
-      "primary": "#72518b",
-      "primary_container": "#f2daff",
+      "on_tertiary_container": "#2d0e34",
+      "outline": "#74777f",
+      "outline_variant": "#c4c6d0",
+      "primary": "#005ac1",
+      "primary_container": "#d8e2ff",
       "scrim": "#000000",
-      "secondary": "#655b6a",
-      "secondary_container": "#ecdef1",
+      "secondary": "#535e78",
+      "secondary_container": "#d8e2ff",
       "shadow": "#000000",
-      "source_color": "#bb96d6",
-      "surface": "#fffbff",
-      "surface_variant": "#e9e0e8",
-      "tertiary": "#7a5557",
-      "tertiary_container": "#ffdadb"
+      "source_color": "#4285f4",
+      "surface": "#fefbff",
+      "surface_variant": "#e1e2ec",
+      "tertiary": "#76517b",
+      "tertiary_container": "#fed6ff"
     }
   },
   "colors_android": {
     "amoled": {
-      "accent_surface": "#fbecff",
-      "color_accent_primary": "#f2daff",
-      "color_accent_primary_variant": "#c29ddd",
-      "color_accent_secondary": "#ecdef1",
-      "color_accent_secondary_variant": "#b4a7b9",
-      "color_accent_tertiary": "#ffdadb",
-      "color_accent_tertiary_variant": "#cda0a3",
+      "accent_surface": "#edf0ff",
+      "color_accent_primary": "#d8e2ff",
+      "color_accent_primary_variant": "#80aaff",
+      "color_accent_secondary": "#d8e2ff",
+      "color_accent_secondary_variant": "#a0abc8",
+      "color_accent_tertiary": "#fed6ff",
+      "color_accent_tertiary_variant": "#c89dcb",
       "color_background": "#000000",
       "color_background_floating": "#000000",
-      "color_surface": "#121013",
-      "color_surface_highlight": "#1d1b1d",
-      "color_surface_variant": "#272528",
-      "off_state": "#323032",
-      "scrim_android": "#cac5c8",
-      "surface_header": "#1d1b1d",
-      "text_color_primary": "#f5eff2",
-      "text_color_primary_inverse": "#1d1b1d",
-      "text_color_secondary": "#ccc4cc",
-      "text_color_secondary_inverse": "#494649",
-      "text_color_tertiary": "#958f96",
-      "text_color_tertiary_inverse": "#7a7679",
-      "text_primary_on_accent": "#1d1b1d",
-      "text_secondary_on_accent": "#4a454c",
+      "color_surface": "#101114",
+      "color_surface_highlight": "#1b1b1f",
+      "color_surface_variant": "#252629",
+      "off_state": "#303033",
+      "scrim_android": "#c7c6ca",
+      "source_color": "#4285f4",
+      "surface_header": "#1b1b1f",
+      "text_color_primary": "#f2f0f4",
+      "text_color_primary_inverse": "#1b1b1f",
+      "text_color_secondary": "#c4c6d0",
+      "text_color_secondary_inverse": "#46464a",
+      "text_color_tertiary": "#8e9099",
+      "text_color_tertiary_inverse": "#77777a",
+      "text_primary_on_accent": "#1b1b1f",
+      "text_secondary_on_accent": "#44474f",
       "under_surface": "#000000",
       "volume_background": "#000000"
     },
     "dark": {
-      "accent_surface": "#fbecff",
-      "color_accent_primary": "#f2daff",
-      "color_accent_primary_variant": "#c29ddd",
-      "color_accent_secondary": "#ecdef1",
-      "color_accent_secondary_variant": "#b4a7b9",
-      "color_accent_tertiary": "#ffdadb",
-      "color_accent_tertiary_variant": "#cda0a3",
-      "color_background": "#1d1b1d",
-      "color_background_floating": "#1d1b1d",
-      "color_surface": "#323032",
-      "color_surface_highlight": "#555154",
-      "color_surface_variant": "#494649",
-      "off_state": "#323032",
-      "scrim_android": "#cac5c8",
-      "surface_header": "#494649",
-      "text_color_primary": "#f5eff2",
-      "text_color_primary_inverse": "#1d1b1d",
-      "text_color_secondary": "#ccc4cc",
-      "text_color_secondary_inverse": "#494649",
-      "text_color_tertiary": "#958f96",
-      "text_color_tertiary_inverse": "#7a7679",
-      "text_primary_on_accent": "#1d1b1d",
-      "text_secondary_on_accent": "#4a454c",
+      "accent_surface": "#edf0ff",
+      "color_accent_primary": "#d8e2ff",
+      "color_accent_primary_variant": "#80aaff",
+      "color_accent_secondary": "#d8e2ff",
+      "color_accent_secondary_variant": "#a0abc8",
+      "color_accent_tertiary": "#fed6ff",
+      "color_accent_tertiary_variant": "#c89dcb",
+      "color_background": "#1b1b1f",
+      "color_background_floating": "#1b1b1f",
+      "color_surface": "#303033",
+      "color_surface_highlight": "#525256",
+      "color_surface_variant": "#46464a",
+      "off_state": "#303033",
+      "scrim_android": "#c7c6ca",
+      "source_color": "#4285f4",
+      "surface_header": "#46464a",
+      "text_color_primary": "#f2f0f4",
+      "text_color_primary_inverse": "#1b1b1f",
+      "text_color_secondary": "#c4c6d0",
+      "text_color_secondary_inverse": "#46464a",
+      "text_color_tertiary": "#8e9099",
+      "text_color_tertiary_inverse": "#77777a",
+      "text_primary_on_accent": "#1b1b1f",
+      "text_secondary_on_accent": "#44474f",
       "under_surface": "#000000",
-      "volume_background": "#3d3a3d"
+      "volume_background": "#3b3b3f"
     },
     "light": {
-      "accent_surface": "#fbecff",
-      "color_accent_primary": "#f2daff",
-      "color_accent_primary_variant": "#72518b",
-      "color_accent_secondary": "#ecdef1",
-      "color_accent_secondary_variant": "#655b6a",
-      "color_accent_tertiary": "#ffdadb",
-      "color_accent_tertiary_variant": "#7a5557",
-      "color_background": "#f5eff2",
-      "color_background_floating": "#fef8fb",
-      "color_surface": "#fef8fb",
+      "accent_surface": "#edf0ff",
+      "color_accent_primary": "#d8e2ff",
+      "color_accent_primary_variant": "#005ac1",
+      "color_accent_secondary": "#d8e2ff",
+      "color_accent_secondary_variant": "#535e78",
+      "color_accent_tertiary": "#fed6ff",
+      "color_accent_tertiary_variant": "#76517b",
+      "color_background": "#f2f0f4",
+      "color_background_floating": "#faf9fd",
+      "color_surface": "#faf9fd",
       "color_surface_highlight": "#ffffff",
-      "color_surface_variant": "#e7e1e4",
-      "off_state": "#323032",
-      "scrim_android": "#cac5c8",
-      "surface_header": "#e7e1e4",
-      "text_color_primary": "#1d1b1d",
-      "text_color_primary_inverse": "#f5eff2",
-      "text_color_secondary": "#4a454c",
-      "text_color_secondary_inverse": "#cac5c8",
-      "text_color_tertiary": "#7b757c",
-      "text_color_tertiary_inverse": "#948f93",
-      "text_primary_on_accent": "#1d1b1d",
-      "text_secondary_on_accent": "#4a454c",
+      "color_surface_variant": "#e3e2e6",
+      "off_state": "#303033",
+      "scrim_android": "#c7c6ca",
+      "source_color": "#4285f4",
+      "surface_header": "#e3e2e6",
+      "text_color_primary": "#1b1b1f",
+      "text_color_primary_inverse": "#f2f0f4",
+      "text_color_secondary": "#44474f",
+      "text_color_secondary_inverse": "#c7c6ca",
+      "text_color_tertiary": "#74777f",
+      "text_color_tertiary_inverse": "#919094",
+      "text_primary_on_accent": "#1b1b1f",
+      "text_secondary_on_accent": "#44474f",
       "under_surface": "#000000",
-      "volume_background": "#3d3a3d"
+      "volume_background": "#3b3b3f"
     }
   }
 }
@@ -288,7 +295,7 @@ matugen color hsl "hsl(216.34, 45.75%, 45.88%)" -m "amoled"
 ```
 
 ### Creating templates
-The basic syntax for using colors is `prefix + {color}` (The default prefix is `@`, so the usage would be `@{color}`).
+The template can be any file type, basic syntax for using colors is `prefix + {color}` (The default prefix is `@`, so the usage would be `@{color}`.
 
 #### Keywords
 If you want a specific scheme, you can use `@{primary.light.hex}`. All available modes/schemes can be found <a href="#usage">here</a>.
@@ -320,61 +327,82 @@ You can also get the image (if it was provided) by using:
 > If no image was provided, Matugen will just skip over the image keyword
 
 #### Example of all the color keywords:
-```css
-/*colors.css*/
-@define-color primary @{primary};
-@define-color on_primary @{on_primary};
-@define-color primary_container @{primary_container};
-@define-color on_primary_container @{on_primary_container};
-@define-color secondary @{secondary};
-@define-color on_secondary @{on_secondary};
-@define-color secondary_container @{secondary_container};
-@define-color on_secondary_container @{on_secondary_container};
-@define-color tertiary @{tertiary};
-@define-color on_tertiary @{on_tertiary};
-@define-color tertiary_container @{tertiary_container};
-@define-color on_tertiary_container @{on_tertiary_container};
-@define-color error @{error};
-@define-color on_error @{on_error};
-@define-color error_container @{error_container};
-@define-color on_error_container @{on_error_container};
-@define-color background @{background};
-@define-color on_background @{on_background};
-@define-color surface @{surface};
-@define-color on_surface @{on_surface};
-@define-color surface_variant @{surface_variant};
-@define-color on_surface_variant @{on_surface_variant};
-@define-color outline @{outline};
-@define-color shadow @{shadow};
-@define-color scrim @{scrim};
-@define-color inverse_surface @{inverse_surface};
-@define-color inverse_on_surface @{inverse_on_surface};
-@define-color inverse_primary @{inverse_primary};
+```rust
+pub const COLORS: [&str; 46] = [
+    "source_color",
+    "primary",
+    "primary_fixed",
+    "primary_fixed_dim",
+    "on_primary",
+    "on_primary_fixed",
+    "on_primary_fixed_variant",
+    "primary_container",
+    "on_primary_container",
+    "secondary",
+    "secondary_fixed",
+    "secondary_fixed_dim",
+    "on_secondary",
+    "on_secondary_fixed",
+    "on_secondary_fixed_variant",
+    "secondary_container",
+    "on_secondary_container",
+    "tertiary",
+    "tertiary_fixed",
+    "tertiary_fixed_dim",
+    "on_tertiary",
+    "on_tertiary_fixed",
+    "on_tertiary_fixed_variant",
+    "tertiary_container",
+    "on_tertiary_container",
+    "error",
+    "on_error",
+    "error_container",
+    "on_error_container",
+    "surface",
+    "on_surface",
+    "on_surface_variant",
+    "outline",
+    "outline_variant",
+    "shadow",
+    "scrim",
+    "inverse_surface",
+    "inverse_on_surface",
+    "inverse_primary",
+    "surface_dim",
+    "surface_bright",
+    "surface_container_lowest",
+    "surface_container_low",
+    "surface_container",
+    "surface_container_high",
+    "surface_container_highest",
+];
 
-@define-color source_color @{source_color};
-@define-color color_accent_primary @{color_accent_primary};
-@define-color color_accent_primary_variant @{color_accent_primary_variant};
-@define-color color_accent_secondary @{color_accent_secondary};
-@define-color color_accent_secondary_variant @{color_accent_secondary_variant};
-@define-color color_accent_tertiary @{color_accent_tertiary};
-@define-color color_accent_tertiary_variant @{color_accent_tertiary_variant};
-@define-color text_color_primary @{text_color_primary};
-@define-color text_color_secondary @{text_color_secondary};
-@define-color text_color_tertiary @{text_color_tertiary};
-@define-color text_color_primary_inverse @{text_color_primary_inverse};
-@define-color text_color_secondary_inverse @{text_color_secondary_inverse};
-@define-color text_color_tertiary_inverse @{text_color_tertiary_inverse};
-@define-color color_background @{color_background};
-@define-color color_background_floating @{color_background_floating};
-@define-color color_surface @{color_surface};
-@define-color color_surface_variant @{color_surface_variant};
-@define-color color_surface_highlight @{color_surface_highlight};
-@define-color surface_header @{surface_header};
-@define-color under_surface @{under_surface};
-@define-color off_state @{off_state};
-@define-color accent_surface @{accent_surface};
-@define-color text_primary_on_accent @{text_primary_on_accent};
-@define-color text_secondary_on_accent @{text_secondary_on_accent};
-@define-color volume_background @{volume_background};
-@define-color scrim_android @{scrim_android};
+pub const COLORS_ANDROID: [&str; 26] = [
+    "source_color",
+    "color_accent_primary",
+    "color_accent_primary_variant",
+    "color_accent_secondary",
+    "color_accent_secondary_variant",
+    "color_accent_tertiary",
+    "color_accent_tertiary_variant",
+    "text_color_primary",
+    "text_color_secondary",
+    "text_color_tertiary",
+    "text_color_primary_inverse",
+    "text_color_secondary_inverse",
+    "text_color_tertiary_inverse",
+    "color_background",
+    "color_background_floating",
+    "color_surface",
+    "color_surface_variant",
+    "color_surface_highlight",
+    "surface_header",
+    "under_surface",
+    "off_state",
+    "accent_surface",
+    "text_primary_on_accent",
+    "text_secondary_on_accent",
+    "volume_background",
+    "scrim_android", // Should just be `scrim`, renamed so its not the same as `scrim` in `COLORS`
+];
 ```
