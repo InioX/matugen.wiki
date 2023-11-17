@@ -323,7 +323,7 @@ You can also get the image (if it was provided) by using:
 ```css
 @import url("@{image}"); /* Result: /home/ini/Downloads/wallpaper.jpg */
 ```
-> [!Note]
+> [!NOTE]
 > If no image was provided, Matugen will just ignore the `image` keyword
 
 #### Example of all the color keywords:
