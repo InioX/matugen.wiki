@@ -96,7 +96,7 @@ Here is a list of different locations for the configuration file:
 - Linux: `/home/user/.config/matugen/config.toml`
 - MacOS: `/Users/user/Library/Application Support/com.InioX.matugen/config.toml`
 
-> **Note**
+> [!TIP]
 > You can also use a custom configuration path by using the `-c` argument
 
 ### Configuration items
@@ -151,7 +151,8 @@ dunst = true
 | output_path     | PathBuf               | None                      | Path to export the template to.         |
 
 ### Modes
->**Note** The `mode` key will override the mode specified in the arguments, only for that template.
+> [!NOTE]
+> The `mode` key will override the mode specified in the arguments, only for that template.
 
 For all available modes, look at the <a href="#usage">usage</a>.
 
