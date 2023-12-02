@@ -49,11 +49,8 @@ You can also get the image (if it was provided) by using:
 @define-color on_error @{on_error};
 @define-color error_container @{error_container};
 @define-color on_error_container @{on_error_container};
-@define-color background @{background};
-@define-color on_background @{on_background};
 @define-color surface @{surface};
 @define-color on_surface @{on_surface};
-@define-color surface_variant @{surface_variant};
 @define-color on_surface_variant @{on_surface_variant};
 @define-color outline @{outline};
 @define-color shadow @{shadow};
