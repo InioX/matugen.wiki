@@ -104,7 +104,7 @@ Here is a list of different locations for the configuration file:
 | wallpaper_tool       | String        | None      | The wallpaper tool to use (`Swwww`, `Swaybg`, `Feh`, `Nitrogen`).                               |
 | prefix               | String        | "@"       | The prefix to use (for example: `@{primary}`)                                                   |
 | ~~reload_gtk_theme~~ | ~~bool~~      | ~~false~~ | ~~Whether to reload the gtk theme.~~ **REMOVED, USE `gtk_theme` in `config.reload_apps_list`.** |
-| run_after            | Vec<String>   | []        | The commands to run after the templates have been generated.                                    |
+| ~run_after~            | ~Vec<String>~   | ~[]~        | ~The commands to run after the templates have been generated.~ **REMOVED, USE A WRAPPER FUNCTION FOR MATUGEN INSTEAD.**                                 |
 | swww_options         | <Vec<String>> | []        | The options to use for [Swwww](https://github.com/Horus645/swww)                                |
 | feh_options          | <Vec<String>> | []        | The options to use for [Feh](https://github.com/derf/feh)                                       |
 
