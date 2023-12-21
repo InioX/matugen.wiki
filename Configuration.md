@@ -1,36 +1,67 @@
-### Creating templates
-The basic syntax for using colors is `prefix + {color}` (The default prefix is `@`, so the usage would be `@{color}`).
+## Creating templates
+### Keywords
+> [!IMPORTANT]
+> Since 1.0.0, you have to define the scheme and format instead of leaving both empty for default values.
 
-#### Keywords
-If you want a specific scheme, you can use `@{primary.light.hex}`. All available modes/schemes can be found <a href="#usage">here</a>.
+- Basic syntax: `{{<key>}}`
+- Colors: `{{colors.<color>.<scheme>.<format>}}`
+- Image: `{{image}}`
+- Custom: `{{custom.<keyword>}}`
 
-```css
-@define-color primary @{primary}; /* Result: #ffb783 */
-@define-color primary @{primary.hex}; /* Result: #ffb783 */
-@define-color primary @{primary.rgb}; /* Result: rgb(255, 183, 131) */
-@define-color primary @{primary.rgba}; /* Result: rgba(255, 183, 131, 255) */
-@define-color primary @{primary.strip}; /* Result: ffb783 */
-@define-color primary @{primary.hsl}; /* Result: hsl(25, 100%, 76%) */
-@define-color primary @{primary.hsla}; /* Result: hsla(242.2, 49.4%, 67.45%, 1) */
+#### Colors
+1. All colors start with the `{{colors.` prefix
+2. The color keyword from [here](Example-of-all-the-color-keywords)
+3. The scheme from [here]() or `default`
+4. The format from [here](#Example-of-all-the-formats)
 
-@define-color primary @{background.light.hex}; /* Result: #fffbff */
-@define-color primary @{background.dark.hex}; /* Result: #1e1b19 */
-@define-color primary @{background.amoled.hex}; /* Result: #000000 */
+#### Example:
+```
+{{colors.primary.default.hex}}
+{{colors.primary.default.hex_stripped}}
+{{colors.primary.default.rgb}}
+{{colors.primary.default.rgba}}
+{{colors.primary.default.hsl}}
+{{colors.primary.default.hsla}}
+{{colors.primary.default.red}}
+{{colors.primary.default.green}}
+{{colors.primary.default.blue}}
+{{colors.primary.default.alpha}}
+{{colors.primary.default.hue}}
+{{colors.primary.default.saturation}}
+{{colors.primary.default.lightness}}
+
+{{colors.surface.light.hex}}
+{{colors.surface.dark.hex}}
+{{colors.surface.amoled.hex}}
 ```
 
 You can get the source color (color used for generating colorscheme) by using:
-```css
-@import url("@{source_color}"); /* Result: #ffb783*/
+```
+{{colors.source_color.default.hex}};
 ```
 
-You can also get the image (if it was provided) by using:
-```css
-@import url("@{image}"); /* Result: /home/ini/Downloads/wallpaper.jpg */
+You can also get the image path (if it was provided) by using:
 ```
-> **Note**
-> If no image was provided, Matugen will just skip over the image keyword
+{{image}}
+```
 
-#### Example of all the color keywords:
+### Example of all the formats:
+
+- hex
+- hex_stripped
+- rgb
+- rgba
+- hsl
+- hsla
+- red
+- green
+- blue
+- alpha
+- hue
+- saturation
+- lightness
+
+### Example of all the color keywords:
 ```css
 @define-color source_color @{source_color};
 @define-color primary @{primary};
