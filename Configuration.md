@@ -40,9 +40,16 @@ You can get the source color (color used for generating colorscheme) by using:
 {{colors.source_color.default.hex}};
 ```
 
+#### Image
 You can also get the image path (if it was provided) by using:
 ```
 {{image}}
+```
+
+#### Custom
+You can use your custom defined keywords from config by using:
+```
+{{<custom>.<keyword>}}
 ```
 
 ### Example of all the formats:
