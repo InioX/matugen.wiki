@@ -269,11 +269,24 @@ matugen image /path/to/wallpaper/ -m "dark"
 matugen image /path/to/wallpaper/ -m "light"
 # AMOLED/"pure dark" mode
 matugen image /path/to/wallpaper/ -m "amoled"
-
 ```
 Example:
 ```sh
 matugen image ~/wall/snow.png -l
+```
+
+#### Web Image
+> [!WARNING]
+> Using this will not:
+> - Set the wallpaper
+> - Replace the {{image}} keyword
+> 
+> The above might be implemented in the future.
+
+Same as image, but it fetches the image from web.
+
+```sh
+matugen web-image <url>
 ```
      
 ### Generate from a color
@@ -293,35 +306,3 @@ matugen color hex "#ffbf9b"
 matugen color rgb "rgb(63, 106, 171)" -m "light"
 matugen color hsl "hsl(216.34, 45.75%, 45.88%)" -m "amoled"
 ```
-
-### Creating templates
-The template can be any file type, basic syntax for using colors is `prefix + {color}` (The default prefix is `@`, so the usage would be `@{color}`.
-
-#### Keywords
-If you want a specific scheme, you can use `@{primary.light.hex}`. All available modes/schemes can be found <a href="#usage">here</a>.
-
-```css
-@define-color primary @{primary}; /* Result: #ffb783 */
-@define-color primary @{primary.hex}; /* Result: #ffb783 */
-@define-color primary @{primary.rgb}; /* Result: rgb(255, 183, 131) */
-@define-color primary @{primary.rgba}; /* Result: rgba(255, 183, 131, 255) */
-@define-color primary @{primary.strip}; /* Result: ffb783 */
-@define-color primary @{primary.hsl}; /* Result: hsl(25, 100%, 76%) */
-@define-color primary @{primary.hsla}; /* Result: hsla(242.2, 49.4%, 67.45%, 1) */
-
-@define-color primary @{background.light.hex}; /* Result: #fffbff */
-@define-color primary @{background.dark.hex}; /* Result: #1e1b19 */
-@define-color primary @{background.amoled.hex}; /* Result: #000000 */
-```
-
-You can get the source color (color used for generating colorscheme) by using:
-```css
-@import url("@{source_color}"); /* Result: #ffb783*/
-```
-
-You can also get the image (if it was provided) by using:
-```css
-@import url("@{image}"); /* Result: /home/ini/Downloads/wallpaper.jpg */
-```
-> [!NOTE]
-> If no image was provided, Matugen will just ignore the `image` keyword
