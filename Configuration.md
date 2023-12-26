@@ -1,4 +1,18 @@
 ## Creating templates
+
+### Custom keywords
+Example config:
+```toml
+[config.custom_keywords.font]
+find = 'font1'
+replace = 'Google Sans'
+```
+Usage in templates:
+```
+{{ custom.font1 }}
+```
+
+
 ### Keywords
 > [!IMPORTANT]
 > Since 1.0.0, you have to define the scheme and format instead of leaving both empty for default values.
