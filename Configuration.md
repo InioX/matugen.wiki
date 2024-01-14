@@ -1,6 +1,6 @@
-## Creating templates
+# Creating templates
 
-### Custom keywords
+## Custom keywords
 Example config:
 ```toml
 [config.custom_keywords.font]
@@ -13,7 +13,7 @@ Usage in templates:
 ```
 
 
-### Keywords
+## Keywords
 > [!IMPORTANT]
 > Since 1.0.0, you have to define the scheme and format instead of leaving both empty for default values.
 
@@ -22,7 +22,7 @@ Usage in templates:
 - Image: `{{image}}`
 - Custom: `{{custom.<keyword>}}`
 
-#### Colors
+## Colors
 ![matugen-keyword](https://github.com/InioX/matugen/assets/81521595/de03487e-211f-4135-a23f-38f55f3fd7b3)
 
 `A` - All colors start with the `{{colors.` prefix
@@ -34,7 +34,7 @@ Usage in templates:
 `D` - The format from [here](#Example-of-all-the-formats)
 
 
-#### Example:
+### Example:
 > [!TIP]
 > To get a list of all keywords you can use, run:
 > ```shell
@@ -66,7 +66,7 @@ You can get the source color (color used for generating colorscheme) by using:
 {{colors.source_color.default.hex}};
 ```
 
-#### Image
+### Image
 You can also get the image path (if it was provided) by using:
 ```
 {{image}}
@@ -78,7 +78,7 @@ You can use your custom defined keywords from config by using:
 {{<custom>.<keyword>}}
 ```
 
-### Example of all the formats:
+## Example of all the formats:
 
 - hex
 - hex_stripped
@@ -94,7 +94,7 @@ You can use your custom defined keywords from config by using:
 - saturation
 - lightness
 
-## Configuration
+# Configuration
 Here is a list of different locations for the configuration file:
 - Windows: `C:\Users\user\AppData\Roaming\InioX\matugen\config\config.toml`
 - Linux: `/home/user/.config/matugen/config.toml`
@@ -115,7 +115,7 @@ Here is a list of different locations for the configuration file:
 | swww_options         | <Vec<String>> | []        | The options to use for [Swwww](https://github.com/Horus645/swww)                                |
 | feh_options          | <Vec<String>> | []        | The options to use for [Feh](https://github.com/derf/feh)                                       |
 
-### Apps
+## Apps
 | Name      | Type | Default | Description                      |
 |-----------|------|---------|----------------------------------|
 | kitty     | bool | true    | Whether to reload kitty.         |
