@@ -1,18 +1,5 @@
 # Creating templates
 
-## Custom keywords
-Example config:
-```toml
-[config.custom_keywords.font]
-find = 'font1'
-replace = 'Google Sans'
-```
-Usage in templates:
-```
-{{ custom.font1 }}
-```
-
-
 ## Keywords
 > [!IMPORTANT]
 > Since 1.0.0, you have to define the scheme and format instead of leaving both empty for default values.
@@ -33,38 +20,52 @@ Usage in templates:
 
 `D` - The format from [here](#Example-of-all-the-formats)
 
+### Example of all the color keywords:
+| Keyword                    	| Keyword                       |
+|----------------------------	|----------------------------	|
+| primary                    	|error                      	|
+| on_primary                 	|on_error                   	|
+| primary_container          	|error_container            	|
+| on_primary_container       	|on_error_container         	|
+| inverse_primary            	|surface_dim                	|
+| primary_fixed              	|surface                    	|
+| primary_fixed_dim          	|surface_bright             	|
+| on_primary_fixed           	|surface_container_lowest   	|
+| on_primary_fixed_variant   	|surface_container_low      	|
+| secondary                  	|surface_container          	|
+| on_secondary               	|surface_container_high     	|
+| secondary_container        	|surface_container_highest  	|
+| on_secondary_container     	|on_surface                 	|
+| secondary_fixed            	|on_surface_variant         	|
+| secondary_fixed_dim        	|outline                    	|
+| on_secondary_fixed         	|outline_variant            	|
+| on_secondary_fixed_variant 	|inverse_surface            	|
+| tertiary                   	|inverse_on_surface         	|
+| on_tertiary                	|surface_variant            	|
+| tertiary_container         	|background                 	|
+| on_tertiary_container      	|on_background              	|
+| tertiary_fixed             	|shadow                     	|
+| tertiary_fixed_dim         	|scrim                      	|
+| on_tertiary_fixed          	|on_tertiary_fixed_variant  	
+| source_color  	|
 
-#### Example:
-> [!TIP]
-> To get a list of all keywords you can use, run:
-> ```shell
-> matugen color hex "#ffbf9b" --show-colors
-> ```
+### Example of all the formats:
 
-```
-{{colors.primary.default.hex}}
-{{colors.primary.default.hex_stripped}}
-{{colors.primary.default.rgb}}
-{{colors.primary.default.rgba}}
-{{colors.primary.default.hsl}}
-{{colors.primary.default.hsla}}
-{{colors.primary.default.red}}
-{{colors.primary.default.green}}
-{{colors.primary.default.blue}}
-{{colors.primary.default.alpha}}
-{{colors.primary.default.hue}}
-{{colors.primary.default.saturation}}
-{{colors.primary.default.lightness}}
-
-{{colors.surface.light.hex}}
-{{colors.surface.dark.hex}}
-{{colors.surface.amoled.hex}}
-```
-
-You can get the source color (color used for generating colorscheme) by using:
-```
-{{colors.source_color.default.hex}};
-```
+| Format       	| Example Output             	|
+|--------------	|----------------------------	|
+| hex          	| `#ffffff`                  	|
+| hex_stripped 	| `ffffff`                   	|
+| rgb          	| `rgb(255, 255, 255)`       	|
+| rgba         	| `rgba(255, 255, 255, 255)` 	|
+| hsl          	| `hsl(0, 0%, 0%)`           	|
+| hsla         	| `hsla(0, 0%, 0%, 0.0)`     	|
+| red          	| `255`                      	|
+| green        	| `255`                      	|
+| blue         	| `255`                      	|
+| alpha        	| `255`                      	|
+| hue          	| `255`                      	|
+| saturation   	| `255`                      	|
+| lightness    	| `255`                      	|
 
 ### Image
 You can also get the image path (if it was provided) by using:
@@ -72,27 +73,17 @@ You can also get the image path (if it was provided) by using:
 {{image}}
 ```
 
-#### Custom
-You can use your custom defined keywords from config by using:
+### Custom keywords
+Example config:
+```toml
+[config.custom_keywords.font]
+find = 'font1'
+replace = 'Google Sans'
 ```
-{{<custom>.<keyword>}}
+Usage in templates:
 ```
-
-## Example of all the formats:
-
-- hex
-- hex_stripped
-- rgb
-- rgba
-- hsl
-- hsla
-- red
-- green
-- blue
-- alpha
-- hue
-- saturation
-- lightness
+{{ custom.font1 }}
+```
 
 # Configuration
 Here is a list of different locations for the configuration file:
