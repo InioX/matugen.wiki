@@ -23,10 +23,16 @@ Usage in templates:
 - Custom: `{{custom.<keyword>}}`
 
 #### Colors
-1. All colors start with the `{{colors.` prefix
-2. The color keyword from [here](Example-of-all-the-color-keywords)
-3. The scheme from [here]() or `default`
-4. The format from [here](#Example-of-all-the-formats)
+![matugen-keyword](https://github.com/InioX/matugen/assets/81521595/de03487e-211f-4135-a23f-38f55f3fd7b3)
+
+`A` - All colors start with the `{{colors.` prefix
+
+`B` - The color keyword from [here](Example-of-all-the-color-keywords)
+
+`C` - The scheme from [here]() or `default`
+
+`D` - The format from [here](#Example-of-all-the-formats)
+
 
 #### Example:
 > [!TIP]
