@@ -10,7 +10,7 @@
 - Custom: `{{custom.<keyword>}}`
 
 ## Colors
-![matugen-keyword](https://github.com/InioX/matugen/assets/81521595/de03487e-211f-4135-a23f-38f55f3fd7b3)
+<img src="https://github.com/InioX/matugen/assets/81521595/de03487e-211f-4135-a23f-38f55f3fd7b3" height=50% width=50%>
 
 `A` - All colors start with the `{{colors.` prefix
 
@@ -48,6 +48,8 @@
 | tertiary_fixed_dim         	|scrim                      	|
 | on_tertiary_fixed          	|on_tertiary_fixed_variant  	
 | source_color  	|
+
+<img src="https://github.com/InioX/matugen/assets/81521595/4d8c7caf-b99d-41f5-9d9e-fbe7099029b5" height=50% width=50%>
 
 ### Example of all the formats:
 
