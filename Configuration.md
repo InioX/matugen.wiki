@@ -143,15 +143,9 @@ dunst = true
 ### Adding templates
 | Name            | Type                  | Default                   | Description                             |
 |-----------------|-----------------------|---------------------------|-----------------------------------------|
-| mode            | Option\<Modes\>       | Mode provided in args     | Which scheme to use for the template.   |
+| ~~mode~~            | ~~Option\<Modes\>~~       | ~~Mode provided in args~~     | ~~Which scheme to use for the template.~~   |
 | input_path      | PathBuf               | None                      | Path to the template file.              |
 | output_path     | PathBuf               | None                      | Path to export the template to.         |
-
-### Modes
-> [!NOTE]
-> The `mode` key will override the mode specified in the arguments, only for that template.
-
-For all available modes, look at the <a href="#usage">usage</a>.
 
 ### Example
 ```toml
@@ -160,7 +154,6 @@ For all available modes, look at the <a href="#usage">usage</a>.
 [templates.test] # First way of adding template
 input_path = '~/.config/example/template.css'
 output_path = '~/.config/example'
-mode = "Light" # First letter MUST be upper-case
 
 [templates] # Another way
 test2 = { input_path = '~/.config/example/template2.css', output_path = '~/.config/example2' }
