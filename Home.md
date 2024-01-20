@@ -11,3 +11,4 @@
 ## Contents
 - [Configuration](wiki/Configuration) - Shows information about configuration and creating templates
 - [Usage](wiki/Usage) - Shows usage in the CLI 
+- [Templates Extra](wiki/Templates-Extra) - Additional advanced syntax explanations for templates
