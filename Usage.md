@@ -5,30 +5,26 @@
 <tr>
     <td>Light</td>
     <td>Dark</td>
-    <td>Amoled</sup></td>
   </tr>
     <tr>
     <td><img src="https://media.discordapp.net/attachments/1134177615964545024/1140270597381832774/image.png"></td>
     <td><img src="https://media.discordapp.net/attachments/1134177615964545024/1140270155205713920/image.png"></td>
-    <td><img src="https://media.discordapp.net/attachments/1134177615964545024/1140270375956119623/image.png"></td>
   </tr>
 </table>
 
-### Palettes
+### Types
 <img src="./assets/images/palette.gif" width=450>
 
-<table>
-<tr>
-    <td>Default</td>
-    <td>Triadic</td>
-    <td>Adjacent</sup></td>
-  </tr>
-    <tr>
-    <td><img src="https://cdn.discordapp.com/attachments/1134177615964545024/1140342805013725244/image.png"></td>
-    <td><img src="https://cdn.discordapp.com/attachments/1134177615964545024/1140342896525049866/image.png"></td>
-    <td><img src="https://cdn.discordapp.com/attachments/1134177615964545024/1140342950262472776/image.png"></td>
-  </tr>
-</table>
+
+- List of all types:  
+  - scheme-content
+  - scheme-expressive
+  - scheme-fidelity
+  - scheme-fruit-salad
+  - scheme-monochrome
+  - scheme-neutral
+  - scheme-rainbow
+  - scheme-tonal-spot
 
 ### Json flag
 Allows for dumping the schemes similarly to `--show-colors`, but in a
@@ -267,8 +263,6 @@ matugen -v <other-arguments>
 matugen image /path/to/wallpaper/ -m "dark"
 # Light mode
 matugen image /path/to/wallpaper/ -m "light"
-# AMOLED/"pure dark" mode
-matugen image /path/to/wallpaper/ -m "amoled"
 ```
 Example:
 ```sh
@@ -297,12 +291,10 @@ matugen web-image <url>
 matugen color hsl <hsl color> -m "dark"
 # Light mode
 matugen color hex <hex color> -m "light"
-# AMOLED/"pure dark" mode
-matugen color rgb <rgb color> -m "amoled"
 ```
 Example:
 ```sh
 matugen color hex "#ffbf9b"
 matugen color rgb "rgb(63, 106, 171)" -m "light"
-matugen color hsl "hsl(216.34, 45.75%, 45.88%)" -m "amoled"
+matugen color hsl "hsl(216.34, 45.75%, 45.88%)" -m "dark"
 ```
