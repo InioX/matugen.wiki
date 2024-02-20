@@ -10,9 +10,9 @@ If you want a filter to be added, please open an issue.
 
 ### Example of using a loop for all the colors:
 ```
-{% for name, value in colors %}
+<* for name, value in colors *>
 {{name}}: {{value.default.hex}}
-{% endfor %}
+<* endfor *>
 ```
 Output:
 ```
