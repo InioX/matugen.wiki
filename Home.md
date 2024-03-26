@@ -10,5 +10,7 @@
 
 ## Contents
 - [Configuration](wiki/Configuration) - Shows information about configuration and creating templates
+- [Configuration before 1.0.0](wiki/Configuration-before-1.0.0) - Same as `Configuration` but for the old version.
+- [Filters](wiki/Filters) - Shows usage and examples of using filters in templates 
 - [Usage](wiki/Usage) - Shows usage in the CLI 
-- [Templates Extra](wiki/Templates-Extra) - Additional advanced syntax explanations for templates
+- [Templates Extra](wiki/Templates-Extra) - Additional advanced syntax for templates
