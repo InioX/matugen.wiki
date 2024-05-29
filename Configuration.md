@@ -78,9 +78,8 @@ You can also get the image path (if it was provided) by using:
 ### Custom keywords
 Example config:
 ```toml
-[config.custom_keywords.font]
-find = 'font1'
-replace = 'Google Sans'
+[config.custom_keywords]
+font1 = "Google Sans"
 ```
 Usage in templates:
 ```
