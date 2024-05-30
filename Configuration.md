@@ -86,6 +86,17 @@ Usage in templates:
 {{ custom.font1 }}
 ```
 
+### Custom colors
+Example config:
+```toml
+[config.custom_colors]
+red = { color = "#ff0000", blend = false }
+```
+Usage in templates:
+```
+{{ colors.red.default.hex }}
+```
+
 # Configuration
 Here is a list of different locations for the configuration file:
 - Windows: `C:\Users\user\AppData\Roaming\InioX\matugen\config\config.toml`
