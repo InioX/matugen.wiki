@@ -14,3 +14,30 @@
 - [Filters](wiki/Filters) - Shows usage and examples of using filters in templates 
 - [Usage](wiki/Usage) - Shows usage in the CLI 
 - [Templates Extra](wiki/Templates-Extra) - Additional advanced syntax for templates
+
+## Basics
+Running `matugen image <image_path>` will "compile" all the templates configured in the `[templates]` section of `$HOME/.config/matugen/config.toml`.
+You can do this to get started (assuming you use [swww](https://github.com/Horus645/swww) and it's in matugen's `$PATH`)
+
+#### 1. Write the following to that `config.toml` file
+```toml
+[config.wallpaper]
+command = "swww"
+arguments = ["img", "--transition-type", "center"]
+set = true
+
+
+[templates.waybar]
+input_path = './templates/colors.css'
+output_path = '~/.config/waybar/colors.css'
+post_hook = 'pkill -SIGUSR2 waybar'
+```
+
+#### 2. Copy [colors.css](https://github.com/iniox/matugen-themes/blob/main/templates/colors.css) to `$HOME/.config/matugen/templates/colors.css`
+
+#### 3. Add this line to the top of your `~/.config/waybar/style.css` file
+```css
+@import "colors.css";
+```
+
+#### 4. Run `matugen image <whatever_wallpaper_you_want>`
