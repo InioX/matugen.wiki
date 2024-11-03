@@ -1,4 +1,4 @@
-# Faq
+# FAQ
 
 ## How do I use matugen colors with the hyprland config format?
 
