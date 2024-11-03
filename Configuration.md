@@ -14,9 +14,9 @@
 
 `A` - All colors start with the `{{colors.` prefix
 
-`B` - The color keyword from [here](Example-of-all-the-color-keywords)
+`B` - The color keyword from [here](example-of-all-the-color-keywords)
 
-`C` - The scheme from [here]() or `default`
+`C` - The scheme (light, dark or `default`)
 
 `D` - The format from [here](#Example-of-all-the-formats)
 
