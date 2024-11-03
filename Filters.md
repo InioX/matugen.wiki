@@ -1,8 +1,42 @@
 # Filters
 
+
+## Color manipulation **(RGBA AND HSLA ONLY)**
+<details><summary>Click to expand</summary>
+
+## `set_alpha`
+
+```
+{{ colors.source_color.default.rgba | set_alpha: 0.5 }}
+```
+
+## `set_hue`
+
+- Only for hsla
+
+```
+{{ colors.source_color.default.rgba | set_hue: -180.0 }}
+{{ colors.source_color.default.rgba | set_hue: 90.0 }}
+```
+
+</p>
+</details>
+
 ## Color manipulation
 
 <details><summary>Click to expand</summary>
+
+## `grayscale`
+
+```
+{{ colors.source_color.default.rgba | grayscale }}
+```
+
+## `invert`
+
+```
+{{ colors.source_color.default.rgba | invert }}
+```
 
 ## `set_lightness`
 - Increases/Decreases lightness of the provided color
