@@ -16,6 +16,9 @@
 - [Templates Extra](wiki/Templates-Extra) - Additional advanced syntax for templates
 
 ## Basics
+
+The best way to get started is to look at the official template [theme repo](https://github.com/InioX/matugen-themes)
+
 Running `matugen image <image_path>` will "compile" all the templates configured in the `[templates]` section of `$HOME/.config/matugen/config.toml`.
 You can do this to get started (assuming you use [swww](https://github.com/Horus645/swww) and it's in matugen's `$PATH`)
 
