@@ -106,49 +106,8 @@ Here is a list of different locations for the configuration file:
 > [!TIP]
 > You can also use a custom configuration path by using the `-c` argument
 
-### Configuration items
-| Name                 | Type          | Default   | Description                                                                                     |
-|----------------------|---------------|-----------|-------------------------------------------------------------------------------------------------|
-| reload_apps          | bool          | false     | Whether to reload apps.                                                                         |
-| set_wallpaper        | bool          | false     | Whether to set the wallpaper (if `true`, requires `wallpaper_tool` to be set).                  |
-| wallpaper_tool       | String        | None      | The wallpaper tool to use (`Swwww`, `Swaybg`, `Feh`, `Nitrogen`).                               |
-| ~~prefix~~               | ~~String~~        | ~~"@"~~       | ~~The prefix to use (for example: `@{primary}`)~~                                                   |
-| ~~reload_gtk_theme~~ | ~~bool~~      | ~~false~~ | ~~Whether to reload the gtk theme.~~ **REMOVED, USE `gtk_theme` in `config.reload_apps_list`.** |
-| ~run_after~            | ~Vec<String>~   | ~[]~        | ~The commands to run after the templates have been generated.~ **REMOVED, USE A WRAPPER FUNCTION FOR MATUGEN INSTEAD.**                                 |
-| swww_options         | <Vec<String>> | []        | The options to use for [Swwww](https://github.com/Horus645/swww)                                |
-| feh_options          | <Vec<String>> | []        | The options to use for [Feh](https://github.com/derf/feh)                                       |
-
-## Apps
-| Name      | Type | Default | Description                      |
-|-----------|------|---------|----------------------------------|
-| kitty     | bool | true    | Whether to reload kitty.         |
-| waybar    | bool | true    | Whether to reload waybar.        |
-| dunst     | bool | true    | Whether to reload dunst.         |
-| gtk_theme | bool | true    | Whether to reload the GTK theme. |
-
 ### Example
-```toml
-# config_directory/config.toml
-[config]
-reload_apps = true
-set_wallpaper = true
-wallpaper_tool = 'Swww'
-prefix = '@'
-swww_options = [
-    "--transition-type",
-    "center",
-]
-run_after = [
-    [ "echo", "'hello'" ],
-    [ "echo", "'hello again'" ],
-]
-
-[config.reload_apps_list]
-waybar = true
-kitty = true
-gtk_theme = true
-dunst = true
-```
+[Check the example configuration here](https://github.com/InioX/matugen/blob/main/example/config.toml)
 
 ### Adding templates
 | Name            | Type                  | Default                   | Description                             |
