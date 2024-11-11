@@ -109,6 +109,25 @@ Here is a list of different locations for the configuration file:
 ### Example
 [Check the example configuration here](https://github.com/InioX/matugen/blob/main/example/config.toml)
 
+### Configuring wallpaper
+Wallpaper configuration can be set under `[config.wallpaper]`
+| Name        | Type                  | Default   | Description                                                                            |
+|-------------|-----------------------|-----------|----------------------------------------------------------------------------------------|
+| set         | bool                  | true      | Setting this to false will skip setting wallpaper.                                     |
+| pre_hook    | Option\<String\>        | None      | Runs before setting wallpaper. Useful for, for example, killing the wallpaper daemon.  |
+| command     | String                | None      | Command used for setting wallpaper.                                                    |
+| arguments   | Option\<Vec\<String\>\>   | None      | Arguments to pass to the wallpaper command. The last argument will be the image path.  |
+
+#### Example
+```toml
+# config_directory/config.toml
+[config.wallpaper]
+command = "swww"
+arguments = ["img", "--transition-type", "center"]
+set = true
+# pre_hook = ""
+```
+
 ### Adding templates
 | Name            | Type                  | Default                   | Description                             |
 |-----------------|-----------------------|---------------------------|-----------------------------------------|
@@ -116,7 +135,7 @@ Here is a list of different locations for the configuration file:
 | input_path      | PathBuf               | None                      | Path to the template file.              |
 | output_path     | PathBuf               | None                      | Path to export the template to.         |
 
-### Example
+#### Example
 ```toml
 # config_directory/config.toml
 
