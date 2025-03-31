@@ -5,5 +5,5 @@ To compile with certain features, run `cargo run --features <feature>`
 |-----------------|---------------|
 | update-informer | ❌             |
 | web-image       | ❌             |
-| dump-json       | ❌             |
+| dump-json       | ✅             |
 | ui              | ❌             |
