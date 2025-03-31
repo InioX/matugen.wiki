@@ -1,5 +1,9 @@
+To compile with certain features, run `cargo run --features <feature>`
+
 ### List of features:
-- update-informer
-- web-image
-- dump-json
-- ui
+| Name            | On by default |
+|-----------------|---------------|
+| update-informer | ❌             |
+| web-image       | ❌             |
+| dump-json       | ❌             |
+| ui              | ❌             |
