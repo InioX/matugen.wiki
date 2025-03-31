@@ -14,6 +14,7 @@
 - [Filters](wiki/Filters) - Shows usage and examples of using filters in templates 
 - [Usage](wiki/Usage) - Shows usage in the CLI 
 - [Templates Extra](wiki/Templates-Extra) - Additional advanced syntax for templates
+- [Features](wiki/Features) - Shows how to compile Matugen with features, and which features there are.
 
 ## Basics
 
