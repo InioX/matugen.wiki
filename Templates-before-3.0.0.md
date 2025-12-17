@@ -1,3 +1,13 @@
+<div align="center">
+     <table>
+       <tr>
+          <th>
+          <p>The wiki has been moved <a href="https://github.com/InioX/matugen/wiki">here.</a> and will no longer be updated.</p>
+          </th>
+       </tr>
+     </table>
+</div>
+
 You can use most stuff from the [upon](https://docs.rs/upon/latest/upon/index.html) crate, which includes:
 
 - Expressions: `{{ user.name }}`
