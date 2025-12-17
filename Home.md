@@ -1,4 +1,14 @@
 <div align="center">
+     <table>
+       <tr>
+          <th>
+          <p>The wiki has been moved <a href="https://github.com/InioX/matugen/wiki">here.</a> and will no longer be updated.</p>
+          </th>
+       </tr>
+     </table>
+</div>
+
+<div align="center">
      <img src="https://github.com/InioX/matugen/assets/81521595/66cfec75-702c-4b55-83fc-c474de171057" width=55% height=55%>
      <br><br>
      <img src="https://github.com/InioX/matugen/assets/81521595/ec3a165d-442d-4494-9aec-24254d11ae61" width=50% height=50%>
