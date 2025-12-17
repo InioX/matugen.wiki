@@ -1,3 +1,13 @@
+<div align="center">
+     <table>
+       <tr>
+          <th>
+          <p>The wiki has been moved <a href="https://github.com/InioX/matugen/wiki">here.</a> and will no longer be updated.</p>
+          </th>
+       </tr>
+     </table>
+</div>
+
 ### Creating templates
 The basic syntax for using colors is `prefix + {color}` (The default prefix is `@`, so the usage would be `@{color}`).
 
