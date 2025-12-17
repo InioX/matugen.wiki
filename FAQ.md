@@ -1,3 +1,13 @@
+<div align="center">
+     <table>
+       <tr>
+          <th>
+          <p>The wiki has been moved <a href="https://github.com/InioX/matugen/wiki">here.</a> and will no longer be updated.</p>
+          </th>
+       </tr>
+     </table>
+</div>
+
 # FAQ
 
 ## How do I use matugen colors with the hyprland config format?
